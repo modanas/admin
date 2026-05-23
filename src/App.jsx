@@ -9,9 +9,9 @@ import 'react-toastify/dist/ReactToastify.css';
 
 
 const App = () => {
- 
-  const url = "https://backend-r5gw.onrender.com"
-  // const url = "http://localhost:4000"
+
+  const url = "http://localhost:4000"
+  // const url = "https://backend-r5gw.onrender.com"
 
   return (
     <div>
@@ -19,13 +19,13 @@ const App = () => {
       <Navbar />
       <hr />
       <div className="app-content">
-          <Sidebar />
-          <Routes>
-            <Route path="/" element={<Orders url={url}/>} />
-            <Route path="/add" element={<Add url={url}/>} />
-            <Route path="/list" element={<List url={url}/>} />
-            <Route path="/orders" element={<Orders url={url}/>} />
-          </Routes>
+        <Sidebar />
+        <Routes>
+          <Route path="/" element={<Orders url={url} />} />
+          <Route path="/add" element={<Add url={url} />} />
+          <Route path="/list" element={<List url={url} />} />
+          <Route path="/orders" element={<Orders url={url} />} />
+        </Routes>
       </div>
     </div>
   )

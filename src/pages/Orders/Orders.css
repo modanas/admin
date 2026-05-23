@@ -1,44 +1,111 @@
+.order.add h3 {
+ font-size: 22px;
+ font-weight: 700;
+ color: #2d3436;
+ margin-bottom: 10px;
+}
+
 .order-item {
  display: grid;
  grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr;
  align-items: start;
  gap: 30px;
- border: 1px solid tomato;
- padding: 20px;
- margin: 30px 0;
+ background: #ffffff;
+ border-radius: 12px;
+ box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+ border: 1px solid #f0f0f0;
+ border-left: 4px solid #ff4757;
+ padding: 22px 24px;
+ margin: 16px 0;
  font-size: 14px;
  color: #505050;
+ transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.order-item-food, .order-item-name {
+
+.order-item:hover {
+ transform: translateY(-2px);
+ box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.order-item img {
+ width: 44px;
+ opacity: 0.8;
+}
+
+.order-item-food {
  font-weight: 600;
+ color: #2d3436;
+ line-height: 1.5;
 }
+
 .order-item-name {
- margin-top: 30px;
+ font-weight: 700;
+ margin-top: 20px;
  margin-bottom: 5px;
+ color: #2d3436;
 }
+
 .order-item-address {
  margin-bottom: 10px;
+ line-height: 1.5;
+ color: #777;
 }
+
+.order-item-phone {
+ color: #ff4757;
+ font-weight: 500;
+}
+
 .order-item select {
- background-color: #ffe8e4;
- border: 1px solid tomato;
- width: max(10vw, 120px);
- padding: 10px;
+ background-color: #fff;
+ border: 1.5px solid #e0e0e0;
+ border-radius: 8px;
+ width: max(10vw, 130px);
+ padding: 10px 12px;
  outline: none;
+ font-family: 'Outfit', sans-serif;
+ font-size: 13px;
+ color: #333;
+ cursor: pointer;
+ transition: border-color 0.3s ease, box-shadow 0.3s ease;
+ appearance: auto;
 }
 
+.order-item select:focus {
+ border-color: #ff4757;
+ box-shadow: 0 0 0 3px rgba(255, 71, 87, 0.1);
+}
 
-@media (max-width : 1000px) {
- .order-item {
-  font-size: 12px;
-  grid-template-columns: 0.5fr 2fr 1fr;
-  padding: 15px 8px;
- }
- .order-item select {
-  padding: 5px;
-  font-size: 12px;
- }
- .order-item img {
-  width: 40px;
- }
+@media (max-width: 900px) {
+  .order-item {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 15px;
+    padding: 18px;
+    font-size: 13px;
+  }
+  
+  .order-item > img {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    width: 32px;
+  }
+  
+  .order-item > div {
+    grid-column: 2;
+  }
+  
+  .order-item > p {
+    grid-column: 2;
+    margin: 2px 0;
+  }
+  
+  .order-item > select {
+    grid-column: 2;
+    width: 100%;
+    max-width: 250px;
+    margin-top: 10px;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
 }
